@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Realme 15 Pro+",
+    "price": 499,
+    "description": "Snapdragon 8 Gen 4, 144Hz AMOLED Display"
+  },
+  {
+    "id": 2,
+    "name": "Nova G1 Ultra",
+    "price": 410,
+    "description": "Dimensity 9300, 200MP Camera System"
+  },
+  {
+    "id": 3,
+    "name": "TechTab Pro G2",
+    "price": 899,
+    "description": "M3 Chip equivalent, 12.9 inch Liquid Retina"
+  },
+  {
+    "id": 4,
+    "name": "X-Watch v3",
+    "price": 199,
+    "description": "Sapphire Glass, ECG Monitoring, 5-day Battery"
+  },
+  {
+    "id": 5,
+    "name": "Nova Buds Pro",
+    "price": 120,
+    "description": "Active Noise Cancellation, Hi-Res Audio"
+  }
+]
